@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it using these metadata.
+title: transient-dossier
+version: 0.1.0
+abstract: Benchmark and reference agent for observer-aware transient follow-up.
+license: BSD-3-Clause
+authors:
+  - family-names: Banerjee
+    given-names: Panchajanya
+    email: panchajanya.banerjee@gmail.com
