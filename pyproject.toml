@@ -8,7 +8,12 @@ requires-python = ">=3.12"
 authors = [
     { name = "Panchajanya Banerjee", email = "panchajanya.banerjee@gmail.com" },
 ]
-dependencies = []
+dependencies = [
+    "duckdb",
+    "httpx",
+    "pydantic",
+    "python-dotenv",
+]
 
 [project.scripts]
 tdx = "transient_dossier.cli:main"

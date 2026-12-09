@@ -1,0 +1,4 @@
+2025-01-10 00:00:00
+"objid","name_prefix","name","ra","declination","redshift","typeid","type","reporting_groupid","reporting_group","source_groupid","source_group","discoverydate","discoverymag","discmagfilter","filter","reporters","time_received","internal_names","Discovery_ADS_bibcode","Class_ADS_bibcodes","creationdate","lastmodified"
+"1001","AT","2099zz","10.0","20.0","","","","1","FakeGroup","1","FakeSource","2025-01-01 12:00:00","18.5","1","g","Tester","2025-01-01 13:00:00","fake-internal","","","2025-01-01 13:00:00","2025-01-05 10:00:00"
+"1002","AT","2099yy","11.0","21.0","","","","1","FakeGroup","1","FakeSource","2025-01-02 12:00:00","19.0","1","r","Tester","2025-01-02 13:00:00","fake-internal-2","","","2025-01-02 13:00:00","2025-01-06 10:00:00"

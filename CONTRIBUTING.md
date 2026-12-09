@@ -26,5 +26,5 @@ Record non-trivial design choices under `docs/adr/`. Keep changes small and add 
 
 Read [AGENTS.md](AGENTS.md) before contributing. In particular:
 
-- Do not commit API keys, TNS dumps, `.env`, or `observer.yaml`.
-- Do not add live network calls outside future `adapters/` modules; tests must use fixtures.
+- Do not commit API keys, TNS dumps, `.env`, `data/`, or `observer.yaml`.
+- Network calls belong in `adapters/` only; tests must use fixtures (no live TNS calls).
