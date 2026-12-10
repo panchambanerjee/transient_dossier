@@ -1,0 +1,32 @@
+[
+  {
+    "r:band": "g",
+    "r:midpointMjdTai": 61383.3142466429,
+    "r:psfFlux": 10151.715,
+    "r:psfFluxErr": 133.51807
+  },
+  {
+    "r:band": "g",
+    "r:midpointMjdTai": 61383.313817265,
+    "r:psfFlux": 10172.556,
+    "r:psfFluxErr": 130.33357
+  },
+  {
+    "r:band": "z",
+    "r:midpointMjdTai": 61382.15701779,
+    "r:psfFlux": 13098.892,
+    "r:psfFluxErr": 447.09973
+  },
+  {
+    "r:band": "r",
+    "r:midpointMjdTai": 61382.1550703202,
+    "r:psfFlux": 14304.899,
+    "r:psfFluxErr": 178.72964
+  },
+  {
+    "r:band": "r",
+    "r:midpointMjdTai": 61382.1546231733,
+    "r:psfFlux": 14897.246,
+    "r:psfFluxErr": 195.60788
+  }
+]

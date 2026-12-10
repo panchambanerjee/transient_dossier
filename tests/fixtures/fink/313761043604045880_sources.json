@@ -1,0 +1,37 @@
+[
+  {
+    "r:band": "g",
+    "r:diaSourceId": 171317160516780057,
+    "r:midpointMjdTai": 61383.3142466429,
+    "r:psfFlux": 10042.099,
+    "r:psfFluxErr": 132.01802
+  },
+  {
+    "r:band": "g",
+    "r:diaSourceId": 171317160443379801,
+    "r:midpointMjdTai": 61383.313817265,
+    "r:psfFlux": 10066.524,
+    "r:psfFluxErr": 128.9094
+  },
+  {
+    "r:band": "z",
+    "r:diaSourceId": 171312734196465719,
+    "r:midpointMjdTai": 61382.15701779,
+    "r:psfFlux": 12802.375,
+    "r:psfFluxErr": 436.58057
+  },
+  {
+    "r:band": "r",
+    "r:diaSourceId": 171312734102093873,
+    "r:midpointMjdTai": 61382.1550703202,
+    "r:psfFlux": 14064.842,
+    "r:psfFluxErr": 175.72963
+  },
+  {
+    "r:band": "r",
+    "r:diaSourceId": 171312733880320086,
+    "r:midpointMjdTai": 61382.1546231733,
+    "r:psfFlux": 14531.716,
+    "r:psfFluxErr": 190.6739
+  }
+]
