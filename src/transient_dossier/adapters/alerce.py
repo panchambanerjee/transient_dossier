@@ -277,14 +277,14 @@ def _non_detection_point(
     lim = row.get("diffmaglim")
     if band is None or mjd is None or lim is None:
         return None
-    flux, flux_err = limiting_mag_to_njy(float(lim))
     return LightCurvePoint(
         object_id=str(oid),
         survey=survey,
         band=band,
         mjd_utc=mjd,
-        flux=flux,
-        flux_err=flux_err,
+        flux=None,
+        flux_err=None,
+        upper_limit_flux_njy=limiting_mag_to_njy(float(lim)),
         kind="non-detection",
         available_at=None,
     )

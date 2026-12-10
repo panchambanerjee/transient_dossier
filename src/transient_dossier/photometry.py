@@ -17,15 +17,15 @@ def ab_mag_to_njy(
 ) -> tuple[float, float]:
     """Convert AB magnitude (+ optional sign) to flux in nanojansky."""
     flux = sign * AB_JY_ZEROPOINT * NJY_PER_JY * (10.0 ** (-0.4 * mag))
-    # σ_f = |f| * (ln 10 / 2.5) * σ_m
+    # σ_f = |f| * (ln 10 / 2.5) * σ_m  == |f| * 0.4 * ln(10) * σ_m
     flux_err = abs(flux) * (math.log(10.0) / 2.5) * mag_err
     return flux, flux_err
 
 
-def limiting_mag_to_njy(diffmaglim: float) -> tuple[float, float]:
-    """Convert a 5σ limiting magnitude to a positive limiting flux in nJy."""
+def limiting_mag_to_njy(diffmaglim: float) -> float:
+    """Convert a limiting magnitude to a positive upper-limit flux in nJy."""
     flux, _ = ab_mag_to_njy(diffmaglim, 0.0, sign=1.0)
-    return flux, flux / 5.0
+    return flux
 
 
 def mjd_tai_to_mjd_utc(mjd_tai: float) -> float:

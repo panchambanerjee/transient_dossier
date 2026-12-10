@@ -67,11 +67,14 @@ def test_normalize_tai_to_utc_and_kinds(
     match = next(
         p
         for p in points
-        if p.kind == "detection" and abs(p.flux - expected_flux) < 1e-6
+        if p.kind == "detection"
+        and p.flux is not None
+        and abs(p.flux - expected_flux) < 1e-6
     )
     assert match.band == first_src["r:band"]
     assert match.mjd_utc == pytest.approx(expected_mjd)
     assert match.flux_err == pytest.approx(float(first_src["r:psfFluxErr"]))
+    assert all(p.upper_limit_flux_njy is None for p in points)
 
 
 def test_fetch_uses_cache_without_network(

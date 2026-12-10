@@ -47,6 +47,19 @@ def test_normalize_kinds_and_available_at(
     assert all(p.object_id == OID for p in points)
     assert any(p.band == "r" for p in points)
 
+    nondets = [p for p in points if p.kind == "non-detection"]
+    assert nondets
+    assert all(p.flux is None and p.flux_err is None for p in nondets)
+    assert all(
+        p.upper_limit_flux_njy is not None and p.upper_limit_flux_njy > 0
+        for p in nondets
+    )
+
+    measured = [p for p in points if p.kind != "non-detection"]
+    assert measured
+    assert all(p.flux is not None and p.flux_err is not None for p in measured)
+    assert all(p.upper_limit_flux_njy is None for p in measured)
+
 
 def test_detection_flux_matches_ab_conversion(lightcurve: dict[str, Any]) -> None:
     det = lightcurve["detections"][0]
